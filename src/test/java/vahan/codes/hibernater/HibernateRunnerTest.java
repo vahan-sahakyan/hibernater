@@ -1,6 +1,5 @@
 package vahan.codes.hibernater;
 
-import org.hibernate.annotations.CollectionId;
 import org.junit.jupiter.api.Test;
 import vahan.codes.hibernater.entity.User;
 
@@ -13,14 +12,10 @@ import java.sql.PreparedStatement;
 import java.sql.SQLException;
 import java.time.LocalDate;
 import java.util.Arrays;
-import java.util.Collection;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
-import static org.junit.jupiter.api.Assertions.*;
-
 class HibernateRunnerTest {
-
     @Test
     void HibernateApi() throws SQLException, IllegalAccessException {
         var user = User.builder()
