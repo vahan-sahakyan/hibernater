@@ -1,30 +1,38 @@
 package vahan.codes.hibernater;
 
-import org.hibernate.cfg.Configuration;
+import org.hibernate.SessionFactory;
 import vahan.codes.hibernater.entity.User;
+import vahan.codes.hibernater.util.HibernateUtil;
 
-import java.time.LocalDate;
+import java.util.HashMap;
+import java.util.Map;
 
 public class HibernateRunner {
     public static void main(String[] args) {
-        Configuration configuration = new Configuration();
-        configuration.configure();
 
-//        configuration.addAnnotatedClass(User.class);
-//        configuration.setPhysicalNamingStrategy(new CamelCaseToUnderscoresNamingStrategy());
-        try (var sessionFactory = configuration.buildSessionFactory()) {
-            var session = sessionFactory.openSession();
-            session.beginTransaction();
 
-            session.save(User.builder()
-                    .username("vahan.codes@gmail.com")
-                    .firstname("Vahan")
-                    .lastname("Sahakyan")
-                    .birthDate(LocalDate.of(1996, 3, 14))
-                    .age(23)
-                    .build());
 
-            session.getTransaction().commit();
+        Map<String, User> m = new HashMap<>();
+
+        try (var sessionFactory = HibernateUtil.buildSessionFactory()) {
+            handleSession(sessionFactory, m);
         }
+
+
+    }
+
+    private static void handleSession(SessionFactory sf, Map<String, User> m) {
+        var s = sf.openSession();
+        s.beginTransaction();
+
+        m.put("u2", s.get(User.class, 20));
+
+        var u2 = m.get("u2");
+        System.out.println(m);
+
+        s.getTransaction().commit();
+
+        System.out.println(u2.getCompany().getName());
+
     }
 }

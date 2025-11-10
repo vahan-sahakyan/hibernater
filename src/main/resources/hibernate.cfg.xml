@@ -12,6 +12,7 @@
     <property name="format_sql">true</property>
     <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQL10Dialect</property>
     <mapping class="vahan.codes.hibernater.entity.User" />
+    <mapping class="vahan.codes.hibernater.entity.Company" />
 
     <!-- DB schema will be updated if needed -->
     <!-- <property name="hibernate.hbm2ddl.auto">update</property> -->
