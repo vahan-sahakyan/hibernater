@@ -9,16 +9,11 @@ import java.util.Map;
 
 public class HibernateRunner {
     public static void main(String[] args) {
-
-
-
         Map<String, User> m = new HashMap<>();
 
         try (var sessionFactory = HibernateUtil.buildSessionFactory()) {
             handleSession(sessionFactory, m);
         }
-
-
     }
 
     private static void handleSession(SessionFactory sf, Map<String, User> m) {

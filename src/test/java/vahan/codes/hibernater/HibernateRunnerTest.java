@@ -2,13 +2,58 @@ package vahan.codes.hibernater;
 
 import lombok.Cleanup;
 import org.junit.jupiter.api.Test;
-import vahan.codes.hibernater.entity.Company;
-import vahan.codes.hibernater.entity.User;
+import vahan.codes.hibernater.entity.*;
 import vahan.codes.hibernater.util.HibernateUtil;
 
 import java.sql.SQLException;
+import java.time.Instant;
 
 class HibernateRunnerTest {
+
+    @Test
+    public void checkManyToMany() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        Chat chat = s.get(Chat.class, 1L);
+
+        User user = s.get(User.class, 14L);
+        UserChat userChat = UserChat.builder()
+                .createdAt(Instant.now())
+                .createdBy("Vahan")
+                .build();
+
+        userChat.setChat(chat);
+        userChat.setUser(user);
+
+        s.save(userChat);
+
+        s.getTransaction().commit();
+    }
+
+    @Test
+    public void checkOneToOne() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        User user = User.builder()
+                .username("vahan.codes+10@gmail.com")
+                .build();
+
+        Profile profile = Profile.builder()
+                .language("AM")
+                .street("Komitas")
+                .build();
+
+        s.save(user);
+
+        profile.setUser(user);
+        s.save(profile);
+
+        s.getTransaction().commit();
+    }
 
     @Test
     public void checkOrphalRemoval() {
