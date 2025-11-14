@@ -18,6 +18,21 @@ class HibernateRunnerTest {
     static final List<Integer> GRADES = List.of(7, 2, 9, 5, 0, 1, 5);
 
     @Test
+    public void checkH2() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        var company = Company.builder()
+                .name("Google")
+                .build();
+
+        s.save(company);
+
+        s.getTransaction().commit();
+    }
+
+    @Test
     public void testGetStudentsByCourse() {
         @Cleanup var sf = HibernateUtil.buildSessionFactory();
         @Cleanup var s = sf.openSession();
