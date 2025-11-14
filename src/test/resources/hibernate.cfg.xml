@@ -21,5 +21,7 @@
         <mapping class="vahan.codes.hibernater.entity.Student"/>
         <mapping class="vahan.codes.hibernater.entity.StudentProfile"/>
         <mapping class="vahan.codes.hibernater.entity.Profile"/>
+        <mapping class="vahan.codes.hibernater.entity.Programmer" />
+        <mapping class="vahan.codes.hibernater.entity.Manager" />
     </session-factory>
 </hibernate-configuration>
