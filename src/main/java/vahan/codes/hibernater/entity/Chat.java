@@ -14,7 +14,7 @@ import java.util.List;
 @AllArgsConstructor
 @Builder
 @Entity
-public class Chat {
+public class Chat extends AuditableClass<Long> {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

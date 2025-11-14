@@ -189,13 +189,22 @@ class HibernateRunnerTest {
         @Cleanup var s = sf.openSession();
         s.beginTransaction();
 
-        Chat chat = s.get(Chat.class, 1L);
+//        Chat chat = s.get(Chat.class, 1L);
+//        User user = s.get(User.class, 14L);
+//        UserChat userChat = UserChat.builder()
+//                .createdAt(Instant.now())
+//                .createdBy("Vahan")
+//                .build();
 
-        User user = s.get(User.class, 14L);
-        UserChat userChat = UserChat.builder()
-                .createdAt(Instant.now())
-                .createdBy("Vahan")
-                .build();
+        Chat chat = Chat.builder().name("prs").build();
+        User user = User.builder().username("Vahan").build();
+        UserChat userChat = new UserChat();
+
+        userChat.setCreatedAt(Instant.now());
+        userChat.setCreatedBy("Vahan");
+
+        s.save(user);
+        s.save(chat);
 
         userChat.setChat(chat);
         userChat.setUser(user);
