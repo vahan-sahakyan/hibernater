@@ -2612,3 +2612,43 @@ line 1:61: unexpected token: Enterprise
 [2025-11-14 20:14:51,570] INFO [org.hibernate.orm.connections.access:48] HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@113ee1ce] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
 [2025-11-14 20:14:51,595] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
 [2025-11-14 20:14:51,653] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:h2:mem:hibernater]
+[2025-11-14 20:20:38,997] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-14 20:20:39,188] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-14 20:20:39,227] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-14 20:20:39,229] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 20:20:39,229] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-14 20:20:39,230] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-14 20:20:39,231] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-14 20:20:39,337] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-14 20:20:39,671] INFO [org.hibernate.orm.connections.access:48] HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@41bfa9e9] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+[2025-11-14 20:20:39,674] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,674] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] relation "users" does not exist, skipping
+[2025-11-14 20:20:39,676] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,676] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] table "users" does not exist, skipping
+[2025-11-14 20:20:39,677] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,677] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] relation "profile" does not exist, skipping
+[2025-11-14 20:20:39,678] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,678] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] relation "student" does not exist, skipping
+[2025-11-14 20:20:39,679] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,679] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] relation "student_profile" does not exist, skipping
+[2025-11-14 20:20:39,680] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,681] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] relation "users_chat" does not exist, skipping
+[2025-11-14 20:20:39,681] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,682] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] relation "users_chat" does not exist, skipping
+[2025-11-14 20:20:39,683] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,683] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] table "chat" does not exist, skipping
+[2025-11-14 20:20:39,684] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,684] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] table "company" does not exist, skipping
+[2025-11-14 20:20:39,685] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,685] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] table "course" does not exist, skipping
+[2025-11-14 20:20:39,687] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,688] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] table "profile" does not exist, skipping
+[2025-11-14 20:20:39,689] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,689] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] table "student" does not exist, skipping
+[2025-11-14 20:20:39,692] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,693] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] table "student_profile" does not exist, skipping
+[2025-11-14 20:20:39,694] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 20:20:39,694] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] table "users_chat" does not exist, skipping
+[2025-11-14 20:20:39,695] INFO [org.hibernate.orm.connections.access:48] HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@6b321262] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+[2025-11-14 20:20:39,733] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-14 20:20:39,777] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
