@@ -11,8 +11,16 @@
     <property name="show_sql">true</property>
     <property name="format_sql">true</property>
     <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQL10Dialect</property>
+
     <mapping class="vahan.codes.hibernater.entity.User" />
     <mapping class="vahan.codes.hibernater.entity.Company" />
+    <mapping class="vahan.codes.hibernater.entity.UserChat" />
+    <mapping class="vahan.codes.hibernater.entity.Chat" />
+    <mapping class="vahan.codes.hibernater.entity.Course" />
+    <mapping class="vahan.codes.hibernater.entity.Student" />
+    <mapping class="vahan.codes.hibernater.entity.StudentProfile" />
+    <mapping class="vahan.codes.hibernater.entity.Profile" />
+
 
     <!-- DB schema will be updated if needed -->
     <!-- <property name="hibernate.hbm2ddl.auto">update</property> -->

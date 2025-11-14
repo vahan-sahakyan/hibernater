@@ -24,6 +24,6 @@ public class Chat {
     private String name;
 
     @Builder.Default
-    @ManyToMany(mappedBy = "chat")
+    @OneToMany(mappedBy = "chat")
     private List<UserChat> userChats = new ArrayList<>();
 }

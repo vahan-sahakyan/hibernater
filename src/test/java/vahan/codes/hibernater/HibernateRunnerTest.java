@@ -1,14 +1,172 @@
 package vahan.codes.hibernater;
 
 import lombok.Cleanup;
+import org.hibernate.query.Query;
 import org.junit.jupiter.api.Test;
 import vahan.codes.hibernater.entity.*;
 import vahan.codes.hibernater.util.HibernateUtil;
 
 import java.sql.SQLException;
 import java.time.Instant;
+import java.util.List;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class HibernateRunnerTest {
+    static final String COURSE_NAME = "Java Enterprise";
+    static final List<String> USERNAMES = List.of("bob", "charlie", "frank", "ivan", "leo", "oscar", "ruth");
+    static final List<Integer> GRADES = List.of(7, 2, 9, 5, 0, 1, 5);
+
+    @Test
+    public void testGetStudentsByCourse() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        Course course = s.get(Course.class, 1L);
+
+        List<Student> students = course.getStudents();
+
+        assertEquals(course, students.get(0).getCourse());
+
+        System.out.println(students.get(0).getCourse().getStudents());
+        System.out.println(course);
+
+        students.forEach(System.out::println);
+
+        s.getTransaction().commit();
+    }
+
+
+    @Test
+    public void testAddOneStudentToCourse() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        Course course = s.get(Course.class, 1L);
+        if (course == null) return;
+
+        Student studentToAdd = Student.builder()
+                .course(course)
+                .username("studentToAdd")
+                .build();
+
+        StudentProfile sp = StudentProfile.builder()
+                .student(studentToAdd)
+                .grade(9)
+                .build();
+
+        System.out.println(course);
+
+        s.save(studentToAdd);
+        s.save(sp);
+
+        s.getTransaction().commit();
+    }
+
+    @Test
+    public void testDeleteLowPerformers() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        Course course = s.get(Course.class, 1L);
+        if (course == null) return;
+
+        List<Student> students = course.getStudents();
+
+        List<Student> lowPerformers = students
+                .stream()
+                .filter(st -> st.getStudentProfile().getGrade() < 6)
+                .toList();
+
+        System.out.println(course);
+
+        lowPerformers.forEach(System.out::println);
+        lowPerformers.forEach(s::delete);
+
+        s.getTransaction().commit();
+    }
+
+    @Test
+    public void testAssignStudentProfile() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        Course course = s.get(Course.class, 1L);
+        if (course == null) return;
+
+        List<Student> students = course.getStudents();
+
+        for (int i = 0; i < students.size(); i++) {
+            var st = students.get(i);
+            StudentProfile sp = StudentProfile.builder()
+                    .student(st)
+                    .grade(GRADES.get(i))
+                    .build();
+            s.save(sp);
+        }
+
+        s.getTransaction().commit();
+    }
+
+    @Test
+    public void testAddStudentsToCourse() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        Course course = s.get(Course.class, 1L);
+        if (course == null) return;
+
+        for (String n : USERNAMES) {
+            Student st = Student.builder()
+                    .course(course)
+                    .username(n)
+                    .build();
+            s.save(st);
+        }
+
+        s.getTransaction().commit();
+    }
+
+    @Test
+    public void testDeleteCourse() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        String hql = String.format("FROM Course WHERE name = '%s'", COURSE_NAME);
+        Query<Course> query = s.createQuery(hql, Course.class);
+        List<Course> res = query.getResultList();
+        if (!res.isEmpty()) {
+            System.out.println("Deleting Course '" + COURSE_NAME + "'");
+            Course course = res.get(0);
+            System.out.println(course);
+            s.delete(course);
+        }
+        s.getTransaction().commit();
+    }
+
+    @Test
+    public void testCreateCourseIfNotExists() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
+
+        String hql = String.format("FROM Course WHERE name = '%s'", COURSE_NAME);
+        Query<Course> query = s.createQuery(hql, Course.class);
+        List<Course> res = query.getResultList();
+        if (res.isEmpty()) {
+            System.out.println("Creating Course '" + COURSE_NAME + "'");
+            Course course = Course.builder().id(1L).name(COURSE_NAME).build();
+            System.out.println(course);
+            s.save(course);
+        }
+        s.getTransaction().commit();
+    }
 
     @Test
     public void checkManyToMany() {
