@@ -20,6 +20,7 @@
     <mapping class="vahan.codes.hibernater.entity.Student" />
     <mapping class="vahan.codes.hibernater.entity.StudentProfile" />
     <mapping class="vahan.codes.hibernater.entity.Profile" />
+    <mapping class="vahan.codes.hibernater.entity.Payment" />
 
     <!-- DB schema will be updated if needed -->
     <!-- <property name="hibernate.hbm2ddl.auto">update</property> -->

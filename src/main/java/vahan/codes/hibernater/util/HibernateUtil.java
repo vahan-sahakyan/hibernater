@@ -19,6 +19,7 @@ public class HibernateUtil {
         configuration.addAnnotatedClass(UserChat.class);
         configuration.addAnnotatedClass(Course.class);
         configuration.addAnnotatedClass(Student.class);
+        configuration.addAnnotatedClass(Payment.class);
         return configuration.buildSessionFactory();
     }
 }

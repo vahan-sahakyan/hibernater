@@ -23,6 +23,8 @@ public class HibernateRunner {
         m.put("u2", s.get(User.class, 20));
 
         var u2 = m.get("u2");
+
+        if (u2 == null) return;
         System.out.println(m);
 
         s.getTransaction().commit();
