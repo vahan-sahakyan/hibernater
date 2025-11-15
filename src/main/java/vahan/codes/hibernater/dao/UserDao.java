@@ -58,12 +58,16 @@ public class UserDao {
     }
 
     public Double findAveragePaymentAmountByFirstAndLastNames(Session session, PaymentFilter filter) {
+        var predicate = QPredicate.builder()
+                .add(filter.getFirstName(), user.personalInfo().firstname::eq)
+                .add(filter.getLastName(), user.personalInfo().lastname::eq)
+                .buildAnd();
+
         return new JPAQuery<User>(session)
                 .select(payment.amount.avg())
                 .from(payment)
                 .join(payment.receiver(), user)
-                .where(user.personalInfo().firstname.eq(filter.getFirstName()),
-                        user.personalInfo().lastname.eq(filter.getLastName()))
+                .where(predicate)
                 .fetchOne();
     }
 
