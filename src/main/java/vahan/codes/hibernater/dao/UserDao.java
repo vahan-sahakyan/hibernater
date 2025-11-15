@@ -28,35 +28,69 @@ public class UserDao {
 
 
     public List<User> findAll(Session session) {
-        return Collections.emptyList();
+        return new JPAQuery<User>(session).select(user).from(user).fetch();
     }
 
     public List<User> findAllByFirstName(Session session, String firstName) {
-        return Collections.emptyList();
+        return new JPAQuery<User>(session).select(user).from(user).where(user.personalInfo().firstname.eq(firstName)).fetch();
     }
 
     public List<User> findLimitedUsersOrderedByBirthday(Session session, int limit) {
-        return Collections.emptyList();
+        return new JPAQuery<User>(session).select(user).from(user).orderBy(new OrderSpecifier(Order.ASC, user.personalInfo().birthDate)).limit(limit).fetch();
     }
 
     public List<User> findAllByCompanyName(Session session, String companyName) {
-        return Collections.emptyList();
+        return new JPAQuery<User>(session).select(user).from(company)
+                .join(company.users, user)
+                .where(company.name.eq(companyName))
+                .fetch();
     }
 
     public List<Payment> findAllPaymentsByCompanyName(Session session, String companyName) {
-        return Collections.emptyList();
+        return new JPAQuery<User>(session)
+                .select(payment)
+                .from(company)
+                .join(company.users, user)
+                .join(user.payments, payment)
+                .where(user.company().name.eq(companyName))
+                .orderBy(user.personalInfo().firstname.asc(), payment.amount.asc())
+                .fetch();
     }
 
     public Double findAveragePaymentAmountByFirstAndLastNames(Session session, PaymentFilter filter) {
-        return Double.NaN;
+        return new JPAQuery<User>(session)
+                .select(payment.amount.avg())
+                .from(payment)
+                .join(payment.receiver(), user)
+                .where(user.personalInfo().firstname.eq(filter.getFirstName()),
+                        user.personalInfo().lastname.eq(filter.getLastName()))
+                .fetchOne();
     }
 
     public List<Tuple> findCompanyNamesWithAvgUserPaymentsOrderedByCompanyName(Session session) {
-        return Collections.emptyList();
+        return new JPAQuery<Tuple>(session)
+                .select(company.name, payment.amount.avg())
+                .from(company)
+                .join(company.users, user)
+                .join(user.payments, payment)
+                .groupBy(company.name)
+                .orderBy(company.name.asc())
+                .fetch();
     }
 
     public List<Tuple> isItPossible(Session session) {
-        return Collections.emptyList();
+        return new JPAQuery<Tuple>(session)
+                .select(user, payment.amount.avg())
+                .from(user)
+                .join(user.payments, payment)
+                .groupBy(user.id)
+                .having(payment.amount.avg().gt(
+                        new JPAQuery<Double>(session)
+                                .select(payment.amount.avg())
+                                .from(payment)
+                ))
+                .orderBy(user.personalInfo().firstname.asc())
+                .fetch();
     }
 
     public static UserDao getInstance() {
