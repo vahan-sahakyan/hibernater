@@ -2911,3 +2911,232 @@ line 1:61: unexpected token: Enterprise
 [2025-11-14 21:17:27,083] INFO [org.hibernate.orm.connections.access:48] HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@61e86192] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
 [2025-11-14 21:17:27,128] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
 [2025-11-14 21:17:27,193] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:25:55,430] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-14 21:25:55,648] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-14 21:25:55,697] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-14 21:25:55,699] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:25:55,699] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-14 21:25:55,699] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-14 21:25:55,701] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-14 21:25:55,809] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-14 21:25:56,151] INFO [org.hibernate.orm.connections.access:48] HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@27dc627a] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+[2025-11-14 21:25:56,164] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 21:25:56,164] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] drop cascades to 4 other objects
+[2025-11-14 21:25:56,165] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 21:25:56,165] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] constraint "fks14jvsf9tqrcnly0afsv0ngwv" of relation "profile" does not exist, skipping
+[2025-11-14 21:25:56,170] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 21:25:56,170] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] constraint "fk4n5ew9rhowx26b46nwirrcfdi" of relation "users_chat" does not exist, skipping
+[2025-11-14 21:25:56,183] INFO [org.hibernate.orm.connections.access:48] HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@3f9b7fe1] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+[2025-11-14 21:25:56,227] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-14 21:25:56,254] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:27:06,039] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-14 21:27:06,224] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-14 21:27:06,263] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-14 21:27:06,265] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:27:06,265] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-14 21:27:06,265] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-14 21:27:06,267] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-14 21:27:06,380] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-14 21:27:06,715] INFO [org.hibernate.orm.connections.access:48] HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@661d6bb6] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+[2025-11-14 21:27:06,724] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 21:27:06,724] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] drop cascades to 2 other objects
+[2025-11-14 21:27:06,725] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 21:27:06,726] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] constraint "fks14jvsf9tqrcnly0afsv0ngwv" of relation "profile" does not exist, skipping
+[2025-11-14 21:27:06,729] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:230] SQL Warning Code: 0, SQLState: 00000
+[2025-11-14 21:27:06,729] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:231] constraint "fk4n5ew9rhowx26b46nwirrcfdi" of relation "users_chat" does not exist, skipping
+[2025-11-14 21:27:06,739] INFO [org.hibernate.orm.connections.access:48] HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@7d42404e] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+[2025-11-14 21:27:06,773] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-14 21:27:06,820] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:27:47,009] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-14 21:27:47,195] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-14 21:27:47,232] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-14 21:27:47,234] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:27:47,234] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-14 21:27:47,235] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-14 21:27:47,236] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-14 21:27:47,353] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-14 21:27:47,708] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-14 21:27:47,747] WARN [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:137] SQL Error: 0, SQLState: 23505
+[2025-11-14 21:27:47,747] ERROR [org.hibernate.engine.jdbc.spi.SqlExceptionHelper:142] ERROR: duplicate key value violates unique constraint "uk_r43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(vahan@gmail.com) already exists.
+[2025-11-14 21:27:47,749] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:27:57,374] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-14 21:27:57,554] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-14 21:27:57,592] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-14 21:27:57,594] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:27:57,594] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-14 21:27:57,595] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-14 21:27:57,596] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-14 21:27:57,715] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-14 21:27:58,038] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-14 21:27:58,091] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:29:35,600] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-14 21:29:35,791] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-14 21:29:35,827] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-14 21:29:35,829] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:29:35,829] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-14 21:29:35,829] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-14 21:29:35,831] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-14 21:29:35,942] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-14 21:29:36,264] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-14 21:29:36,368] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:30:27,247] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-14 21:30:27,430] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-14 21:30:27,466] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-14 21:30:27,467] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:30:27,467] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-14 21:30:27,468] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-14 21:30:27,469] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-14 21:30:27,578] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-14 21:30:27,881] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-14 21:30:27,966] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:32:01,330] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-14 21:32:01,565] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-14 21:32:01,605] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-14 21:32:01,607] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-14 21:32:01,607] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-14 21:32:01,608] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-14 21:32:01,609] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-14 21:32:01,722] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-14 21:32:02,088] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-14 21:32:02,182] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:25:11,075] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:25:11,300] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:25:11,341] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:25:11,344] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:25:11,344] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:25:11,344] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:25:11,345] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:25:11,461] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:25:11,796] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:25:11,890] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:30:33,525] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:30:33,706] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:30:33,742] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:30:33,744] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:30:33,744] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:30:33,744] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:30:33,745] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:30:33,857] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:30:34,166] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:30:34,255] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:32:14,089] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:32:14,275] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:32:14,311] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:32:14,314] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:32:14,314] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:32:14,314] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:32:14,315] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:32:14,418] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:32:14,727] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:32:14,815] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:32:48,375] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:32:48,549] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:32:48,586] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:32:48,587] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:32:48,588] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:32:48,588] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:32:48,589] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:32:48,681] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:32:48,972] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:32:49,047] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:35:27,974] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:35:28,158] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:35:28,194] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:35:28,196] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:35:28,196] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:35:28,196] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:35:28,197] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:35:28,309] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:35:28,613] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:35:28,700] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:36:55,963] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:36:56,147] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:36:56,182] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:36:56,185] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:36:56,185] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:36:56,185] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:36:56,186] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:36:56,291] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:36:56,594] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:36:56,681] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:37:26,257] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:37:26,448] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:37:26,483] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:37:26,485] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:37:26,485] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:37:26,485] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:37:26,487] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:37:26,587] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:37:26,914] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:37:26,999] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:38:33,570] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:38:33,753] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:38:33,789] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:38:33,791] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:38:33,792] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:38:33,792] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:38:33,793] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:38:33,910] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:38:34,240] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:38:34,311] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:39:50,392] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:39:50,566] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:39:50,601] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:39:50,603] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:39:50,603] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:39:50,603] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:39:50,605] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:39:50,709] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:39:51,014] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:39:51,060] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:41:20,184] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:41:20,373] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:41:20,410] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:41:20,412] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:41:20,412] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:41:20,412] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:41:20,414] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:41:20,522] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:41:20,844] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:41:20,916] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:42:05,206] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:42:05,410] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:42:05,448] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:42:05,450] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:42:05,451] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:42:05,451] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:42:05,452] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:42:05,558] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:42:05,876] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:42:05,980] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:44:40,386] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:44:40,569] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:44:40,604] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:44:40,606] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:44:40,606] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:44:40,606] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:44:40,607] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:44:40,720] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:44:41,037] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:44:41,132] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:45:30,457] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:45:30,639] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:45:30,676] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:45:30,678] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:45:30,679] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:45:30,679] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:45:30,680] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:45:30,798] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:45:31,104] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:45:31,201] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:51:42,242] INFO [org.hibernate.Version:44] HHH000412: Hibernate ORM core version 5.6.15.Final
+[2025-11-15 14:51:42,420] INFO [org.hibernate.annotations.common.Version:56] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+[2025-11-15 14:51:42,455] WARN [org.hibernate.orm.connections.pooling:75] HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+[2025-11-15 14:51:42,457] INFO [org.hibernate.orm.connections.pooling:119] HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/hs_db_test]
+[2025-11-15 14:51:42,458] INFO [org.hibernate.orm.connections.pooling:128] HHH10001001: Connection properties: {password=****, user=vahan}
+[2025-11-15 14:51:42,458] INFO [org.hibernate.orm.connections.pooling:132] HHH10001003: Autocommit mode: false
+[2025-11-15 14:51:42,459] INFO [org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl:322] HHH000115: Hibernate connection pool size: 20 (min=1)
+[2025-11-15 14:51:42,554] INFO [org.hibernate.dialect.Dialect:175] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL10Dialect
+[2025-11-15 14:51:42,864] INFO [org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:52] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+[2025-11-15 14:51:42,959] INFO [org.hibernate.orm.connections.pooling:550] HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/hs_db_test]

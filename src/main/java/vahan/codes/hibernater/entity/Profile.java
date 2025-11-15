@@ -1,9 +1,6 @@
 package vahan.codes.hibernater.entity;
 
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.Data;
-import lombok.NoArgsConstructor;
+import lombok.*;
 
 import javax.persistence.*;
 
@@ -12,6 +9,7 @@ import javax.persistence.*;
 @AllArgsConstructor
 @Builder
 @Entity
+@ToString(exclude = "user")
 public class Profile {
 
     @Id
@@ -27,7 +25,7 @@ public class Profile {
 
     public void setUser(User user) {
         this.user = user;
-        user.setProfile(this);
+//        user.setProfile(this);
     }
 
 }

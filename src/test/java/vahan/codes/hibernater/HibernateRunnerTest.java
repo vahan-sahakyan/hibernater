@@ -18,41 +18,58 @@ class HibernateRunnerTest {
     static final List<Integer> GRADES = List.of(7, 2, 9, 5, 0, 1, 5);
 
     @Test
-    public void checkInheritence() {
+    public void checkHQL() {
         @Cleanup var sf = HibernateUtil.buildSessionFactory();
         @Cleanup var s = sf.openSession();
         s.beginTransaction();
 
-        var company = Company.builder()
-                .name("Yandex")
-                .build();
+        String name = "Vahan";
+        var users = s.createNamedQuery("findUserByNameAndCompany")
+                .setParameter("firstname", name)
+                .setParameter("company", "Yandex")
+                .list();
 
-        s.save(company);
+        users.forEach(System.out::println);
 
-        var programmer = Programmer.builder()
-                .username("vahan@gmail.com")
-                .language(Language.JAVA)
-                .company(company)
-                .build();
+        s.getTransaction().commit();
+    }
 
-        s.save(programmer);
+    @Test
+    public void checkInheritance() {
+        @Cleanup var sf = HibernateUtil.buildSessionFactory();
+        @Cleanup var s = sf.openSession();
+        s.beginTransaction();
 
-        var manager = Manager.builder()
-                .username("peter@gmail.com")
-                .project(COURSE_NAME)
-                .company(company)
-                .build();
-
-        s.save(manager);
-
-        s.flush();
-        s.clear();
-
-        var p1 = s.get(Programmer.class, 1L);
-        var m1 = s.get(User.class, 2L);
-
-        System.out.println(p1);
-        System.out.println(m1);
+//        var company = Company.builder()
+//                .name("Yandex")
+//                .build();
+//
+//        s.save(company);
+//
+//        var programmer = Programmer.builder()
+//                .username("vahan@gmail.com")
+//                .language(Language.JAVA)
+//                .company(company)
+//                .build();
+//
+//        s.save(programmer);
+//
+//        var manager = Manager.builder()
+//                .username("peter@gmail.com")
+//                .project(COURSE_NAME)
+//                .company(company)
+//                .build();
+//
+//        s.save(manager);
+//
+//        s.flush();
+//        s.clear();
+//
+//        var p1 = s.get(Programmer.class, 1L);
+//        var m1 = s.get(User.class, 2L);
+//
+//        System.out.println(p1);
+//        System.out.println(m1);
 
         s.getTransaction().commit();
     }
@@ -64,7 +81,7 @@ class HibernateRunnerTest {
         s.beginTransaction();
 
         var company = Company.builder()
-                .name("Google")
+                .name("Yandex")
                 .build();
 
         s.save(company);
@@ -230,17 +247,17 @@ class HibernateRunnerTest {
         s.beginTransaction();
 
         Chat chat = Chat.builder().name("prs").build();
-//        User user = User.builder().username("Vahan").build();
+        User user = User.builder().username("Vahan").build();
         UserChat userChat = new UserChat();
 
         userChat.setCreatedAt(Instant.now());
         userChat.setCreatedBy("Vahan");
 
-//        s.save(user);
+        s.save(user);
         s.save(chat);
 
         userChat.setChat(chat);
-//        userChat.setUser(user);
+        userChat.setUser(user);
 
         s.save(userChat);
 
@@ -253,18 +270,18 @@ class HibernateRunnerTest {
         @Cleanup var s = sf.openSession();
         s.beginTransaction();
 
-//        User user = User.builder()
-//                .username("vahan.codes+10@gmail.com")
-//                .build();
+        User user = User.builder()
+                .username("vahan+1@gmail.com")
+                .build();
 
         Profile profile = Profile.builder()
                 .language("AM")
                 .street("Komitas")
                 .build();
 
-//        s.save(user);
+        s.save(user);
 
-//        profile.setUser(user);
+        profile.setUser(user);
         s.save(profile);
 
         s.getTransaction().commit();
@@ -288,12 +305,12 @@ class HibernateRunnerTest {
         Company company = Company.builder()
                 .name("Yandex")
                 .build();
-//        User user = User.builder()
-//                .username("vahan.codes+7@gmail.com")
-//                .build();
+        User user = User.builder()
+                .username("vahan.codes+7@gmail.com")
+                .build();
 
-//        user.setCompany(company);
-//        company.addUser(user);
+        user.setCompany(company);
+        company.addUser(user);
 
         s.save(company);
         s.getTransaction().commit();
